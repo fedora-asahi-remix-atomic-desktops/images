@@ -42,5 +42,4 @@ repos:
   - copr:copr.fedorainfracloud.org:group_asahi:fedora-remix-branding
   - copr:copr.fedorainfracloud.org:group_asahi:fedora-remix-scripts
   - copr:copr.fedorainfracloud.org:group_asahi:kernel
-  - copr:copr.fedorainfracloud.org:group_asahi:mesa
   - copr:copr.fedorainfracloud.org:group_asahi:u-boot
